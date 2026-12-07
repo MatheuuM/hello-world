@@ -3,6 +3,10 @@
   "installCommand": "npm ci --include=dev --ignore-scripts --no-audit --no-fund",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/privacidade", "destination": "/privacy/", "permanent": true },
+    { "source": "/privacidade/", "destination": "/privacy/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
